@@ -13,6 +13,7 @@ External Services:
 
 
 Third Party Libraries:
+
 | Library | Usage | Reference |
 | ------- | ----- | --------- |
 | Microsoft .NET / WPF | Provides the runtime and GUI infrastructure for the application | https://msdn.microsoft.com/en-us/library/ms754130(v=vs.110).aspx |
