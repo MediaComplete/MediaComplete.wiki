@@ -7,8 +7,8 @@ Our project uses a number of 3rd party libraries and services to achieve its goa
 External Services:
 <table>
   <tr><th class="short">Service</th><th>Usage</th><th class="short">Reference</th></tr>
-  <tr><td class="short">Doreso</td><td>Identifies music files based on audio data</td><td class="short">http://doreso.com, http://developer.doreso.com/doc3.html</td></tr>
-  <tr><td class="short">Spotify</td><td>Provides metadata once we've identified a song</td><td class="short">https://developer.spotify.com/web-api/</td></tr>
+  <tr><td>Doreso</td><td>Identifies music files based on audio data</td><td>http://doreso.com, http://developer.doreso.com/doc3.html</td></tr>
+  <tr><td>Spotify</td><td>Provides metadata once we've identified a song</td><td>https://developer.spotify.com/web-api/</td></tr>
 </table>
 
 Third Party Libraries:
@@ -31,6 +31,7 @@ Third Party Libraries:
 <style>
 table {
   width: 100%;
+  table-layout: fixed;
 }
 .short {
   width: 25%;
