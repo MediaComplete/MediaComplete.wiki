@@ -6,9 +6,9 @@ API docs are available at: https://mediacomplete.github.io/Documentation/API
 Our project uses a number of 3rd party libraries and services to achieve its goal. 
 External Services:
 <table>
-  <tr><th>Service</th><th>Usage</th><th>Reference</th></tr>
-  <tr><td>Doreso</td><td>Identifies music files based on audio data</td><td><a>http://doreso.com/</a>, http://developer.doreso.com/doc3.html</td></tr>
-  <tr><td>Spotify</td><td>Provides metadata once we've identified a song</td><td>https://developer.spotify.com/web-api/</td></tr>
+  <tr><th class="short">Service</th><th>Usage</th><th class="short">Reference</th></tr>
+  <tr><td class="short">Doreso</td><td>Identifies music files based on audio data</td><td class="short">http://doreso.com, http://developer.doreso.com/doc3.html</td></tr>
+  <tr><td class="short">Spotify</td><td>Provides metadata once we've identified a song</td><td class="short">https://developer.spotify.com/web-api/</td></tr>
 </table>
 
 Third Party Libraries:
@@ -27,3 +27,12 @@ Third Party Libraries:
   <tr><td>Moq</td><td>A mocking framework for our unit tests</td><td>http://www.moqthis.com/</td></tr>
   <tr><td>SHFB (Sandcastle)</td><td>Generates API docs for our Lib project</td><td>https://github.com/EWSoftware/SHFB</td></tr>
 </table>
+
+<style>
+table {
+  width: 100%;
+}
+.short {
+  width: 25%;
+}
+</style>
