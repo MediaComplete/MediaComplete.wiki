@@ -5,6 +5,7 @@ API docs are available at: https://mediacomplete.github.io/Documentation/API
 ### External Resources
 Our project uses a number of 3rd party libraries and services to achieve its goal. 
 External Services:
+
 | Service | Usage | Reference |
 | ------- | ----- | --------- |
 | Doreso | Identifies music files based on audio data | http://doreso.com, http://developer.doreso.com/doc3.html |
