@@ -6,16 +6,16 @@ API docs are available at: https://mediacomplete.github.io/Documentation/API
 Our project uses a number of 3rd party libraries and services to achieve its goal. 
 External Services:
 
-| Service | Usage | Reference |
-| ------- | ----- | --------- |
+| Service | Usage                     | Reference |
+| ------- | ------------------------- | --------- |
 | Doreso | Identifies music files based on audio data | http://doreso.com, http://developer.doreso.com/doc3.html |
 | Spotify | Provides metadata once we've identified a song | https://developer.spotify.com/web-api/ |
 
 
 Third Party Libraries:
 
-| Library | Usage | Reference |
-| ------- | ----- | --------- |
+| Library | Usage                        | Reference |
+| ------- | ---------------------------- | --------- |
 | Microsoft .NET / WPF | Provides the runtime and GUI infrastructure for the application | https://msdn.microsoft.com/en-us/library/ms754130(v=vs.110).aspx |
 | NAudio | Provides utilities for playing music | https://github.com/naudio/NAudio |
 | FFMPEG | Samples and converts audio for identification | https://ffmpeg.org/ |
