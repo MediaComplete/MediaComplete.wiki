@@ -7,11 +7,20 @@ Our project uses a number of 3rd party libraries and services to achieve its goa
 External Services:
 <table>
   <tr><th>Service</th><th>Usage</th><th>Reference</th></tr>
-  <tr><td>Doreso</td><td>Identifies music files based on audio data</td><td>http://doreso.com/, http://developer.doreso.com/doc3.html</td></tr>
+  <tr><td>Doreso</td><td>Identifies music files based on audio data</td><td><a href="http://doreso.com/"/>, http://developer.doreso.com/doc3.html</td></tr>
   <tr><td>Spotify</td><td>Provides metadata once we've identified a song</td><td>https://developer.spotify.com/web-api/</td></tr>
 </table>
 
 Third Party Libraries:
+<table>
+  <tr><th>Library</th><th>Usage</th><th>Reference</th></tr>
+  <tr><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td></tr>
+</table>
 Library	Usage	Reference
 Microsoft .NET / WPF	Provides the runtime and GUI infrastructure for the application	https://msdn.microsoft.com/en-us/library/ms754130(v=vs.110).aspx
 NAudio	Provides utilities for playing music	https://github.com/naudio/NAudio
